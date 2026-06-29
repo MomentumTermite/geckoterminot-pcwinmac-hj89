@@ -1,4 +1,4 @@
-# 
+# Personalizado geckoterminal sniper bot plugins para Mac OS | VIP geckoterminal sniper bot plugins para PC Windows. Con conversión de formatos y manejo de revert — optimizado para el máximo rendimiento en cada plataforma.
 
 
 
